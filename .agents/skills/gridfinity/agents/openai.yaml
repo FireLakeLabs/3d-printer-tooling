@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gridfinity Workshop"
+  short_description: "Find, design and check Gridfinity organizers"
+  default_prompt: "Use $gridfinity to plan a drawer and prepare the parts for a fit check."

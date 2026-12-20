@@ -1,0 +1,7 @@
+# Plan
+
+Measure the narrowest usable width and depth in mm, obstructions, usable opening at full extension and the vertical clearance over the installed support. Record which edge faces the user. A full grid fits floor(width / 42) × floor(depth / 42). Subtract pitch times count for residual margins. Allow assembly clearance before using a dimension that fits exactly. A common bin spans 42n − 0.5 mm, subtracting once per outer dimension. Nominal height steps are 7 mm. Lips, feet seating into sockets, lids and protruding contents change the installed height.
+
+Make a map with occupied rectangles and a front-left origin or use the [optional public MCP](https://gridfinitylayouttool.com/docs/reference/ai-assistants) via drawer_fit, plan_layout, check_layout, split_plan or baseplate_setup. Public inputs go to an external service. Save the plan locally. A returned design URL may require a browser download. Never infer loaded fit from an empty-bin estimate.
+
+Compare flat, edge, end and both tilt axes. For length L, thickness T and angle a above horizontal, a rectangular envelope projects L cos(a) + T sin(a) horizontally and L sin(a) + T cos(a) vertically. Add actual supports and stops. Sweep the release path past neighbors. A hood may require sliding before lifting. Split large grids at cell boundaries, include edge rails, and label every piece once. Record connector compatibility and the assembled map using [the drawer template](../../../../templates/drawer.md).
