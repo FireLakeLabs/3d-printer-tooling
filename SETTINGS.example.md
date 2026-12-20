@@ -1,11 +1,15 @@
 # Local workshop
 
-Copy to SETTINGS.local.md at the repository root. Edit only the copy. Omit any unknowns. No credentials here.
+Copy to SETTINGS.local.md at the repository root and edit the copy. Omit unknowns and credentials.
 
-- Workspace location within this checkout and any existing libraries
-- Commands, versions, profile names and optional local service addresses
-- Printer, nozzle, usable bed, material and preferences for supports
-- Default fasteners, clearances backed by test pieces and usual design preferences
-- Preferred review views and files, and any limits on remote processing
+## Equipment and commands
 
-Keep measurements for a specific tool or drawer in its own project. Note whether dimensions include feet, handles, an installed baseplate or other projections.
+Record printers, usable bed sizes, nozzles, build surfaces, common materials, installed applications, versions and working commands. Separate estimation presets from production settings.
+
+## Preferences
+
+Describe how to handle supports, appearance, review views, file formats, private references and remote services. Keep constraints for a particular part in its project notes.
+
+## Specialty tools
+
+List optional tools by topic. For example, a Gridfinity section can record generator paths, local tracing service, magnet preferences and tested clearances.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Printing"
+  short_description: "Prepare and verify parts for 3D printing"
+  default_prompt: "Use $3d-printing to check my parts, identify the right exports and prepare an offline slice estimate."

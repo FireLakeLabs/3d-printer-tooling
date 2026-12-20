@@ -48,7 +48,7 @@ def main():
     materials = machine["default_filament_profile"]
     filaments = [resolve(root / "filament", materials[min(i, len(materials)-1)])
                  for i in range(len(machine["nozzle_diameter"]))]
-    scratch = Path(__file__).resolve().parents[4] / "workspace/scratch"
+    scratch = Path(__file__).resolve().parents[1] / "workspace/scratch"
     scratch.mkdir(parents=True, exist_ok=True)
     job = Path(tempfile.mkdtemp(prefix="slice-", dir=scratch))
     print("Diagnostics:", job, flush=True)

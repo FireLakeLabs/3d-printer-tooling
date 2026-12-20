@@ -18,4 +18,4 @@ Use features.BinBlank or features.BinBase for custom work. Measure the returned 
 
 For a slanted tool, draw separate side profiles for the ramp, stop and tool. Measure wall height perpendicular to the ramp. Let dividers brace a thin stop. Set rear support independently of tilt to balance base connection and grip. Support the sturdy surfaces and leave relief under measuring faces and moving controls. Test every state individually. Keep the reference solids distinct from manufacturing geometry. A 3MF containing the whole document can accidentally print the tools.
 
-The [tool holders](../../../../workspace/projects/toolholders/PROJECT.md) include working FreeCAD mesh exports and review rendering. Copy scripts to scratch before adapting. Their geometry and camera bounds are specific to those parts. Inspect stdout for exceptions even after a zero exit.
+The [tool holders](../../../../workspace/projects/gridfinity/toolholders/PROJECT.md) include working FreeCAD mesh exports and review rendering. Copy scripts to scratch before adapting. Their geometry and camera bounds are specific to those parts. Inspect stdout for exceptions even after a zero exit.

@@ -2,7 +2,15 @@
 
 Commands below describe the tested Linux workstation. Run from the checkout root. Existing installations can stay in place. Record paths and overrides in SETTINGS.local.md. See the [tool choices](toolchain.md) before installing optional components.
 
-## Standard parts
+## General CAD and mesh export
+
+The [spacer example](../examples/spacer.md) uses FreeCAD 26.3.0 installed as the org.freecad.FreeCAD Flatpak. It runs the bundled Python interpreter through FreeCADCmd. The graphical application can also open native documents and exchange solids. The Gridfinity add-ons below are optional.
+
+## Offline slicing
+
+The [slice check](../tools/README.md) uses Python 3 and Snapmaker Orca 2.4.2 Flatpak io.github.Snapmaker.Snapmaker_Orca with its bundled Snapmaker U1 profiles. OrcaSlicer 2.5.4 was available for manual review. Select the actual bed and material in the application before printing.
+
+## Standard Gridfinity parts
 
 With uv installed, create an isolated environment for [cq-gridfinity](https://github.com/michaelgale/cq-gridfinity). Tested with Python 3.14, CadQuery 2.8.0 and cqkit 0.5.8.
 
@@ -14,11 +22,11 @@ uv pip install --python .local/cq/bin/python cqgridfinity==0.5.7 cadquery==2.8.0
 .local/cq/bin/gridfinitybase --help
 ```
 
-Try the [bin and two panels](../examples/README.md). The environment lives inside the ignored .local folder. Run setup once. Use its existing executables on later jobs.
+Try the [bin and two panels](../examples/gridfinity.md). The environment lives inside the ignored .local folder. Run setup once. Use its existing executables on later jobs.
 
-## Custom parts and review
+## Gridfinity Workbench
 
-FreeCAD 26.3.0 was installed as org.freecad.FreeCAD. Install [Gridfinity Workbench](https://github.com/Stu142/FreeCAD-Gridfinity-Workbench) with the Addon Manager or put the tagged v0.12.4 package in the user's Mod/Gridfinity directory with package.xml at its root. Locate the application data directory via App.getUserAppDataDir() in FreeCAD. Restart an already open GUI after installation.
+Install [Gridfinity Workbench](https://github.com/Stu142/FreeCAD-Gridfinity-Workbench) with the Addon Manager or put the tagged v0.12.4 package in the user's Mod/Gridfinity directory with package.xml at its root. Locate the application data directory via App.getUserAppDataDir() in FreeCAD. Restart an already open GUI after installation.
 
 Save the [feature example](../.agents/skills/gridfinity/references/design.md) as workspace/scratch/bin.py and run it with the bundled interpreter.
 
@@ -43,7 +51,7 @@ curl -fsS http://127.0.0.1:13042/api/version
 
 Open [the local editor](http://127.0.0.1:13042) after startup. Use podman stop gridfinity-trace and podman start gridfinity-trace for later sessions. Data stays in .local/capture. Move important results into the project. The [capture instructions](../.agents/skills/gridfinity/references/capture.md) include the local API, which may change between versions.
 
-## Extended options
+## Gridfinity Extended
 
 The older 2021.01 OpenSCAD Flatpak did not cover the Extended workflow. The [2026.11-RC1 release](https://github.com/openscad/openscad/releases/tag/openscad-2026.11-RC1) worked separately. Verify the Linux x86_64 AppImage against its published digest, save as .local/OpenSCAD.AppImage and extract it there.
 
@@ -55,8 +63,6 @@ git -C .local/extended checkout 94d5a3e2d39e0b90894c042a255fc487cfcc9197
 
 Use the [Manifold command](../.agents/skills/gridfinity/references/generation.md) for the default cup. Other features may need a different build.
 
-## Slicing and optional planning
-
-The [slice check](../.agents/skills/gridfinity/references/slicing.md) uses Python 3 and Snapmaker Orca 2.4.2 Flatpak io.github.Snapmaker.Snapmaker_Orca with its bundled Snapmaker U1 profiles. OrcaSlicer 2.5.4 was available for manual review. Select the actual bed and material in the application before printing.
+## Optional Gridfinity planning
 
 For optional online planning, configure an HTTP MCP connection named gridfinity to https://gridfinitylayouttool.com/api/mcp using your agent's server settings. [Planner instructions](../.agents/skills/gridfinity/references/planning.md) also cover local calculations. Only send information suitable for that public service.

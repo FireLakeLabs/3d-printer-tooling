@@ -1,9 +1,13 @@
-# Slice locally
+# Shared workshop tools
 
-For a Snapmaker U1 with the Snapmaker Orca Flatpak run from the repository root:
+## Offline slice estimate
+
+Use [slice-check.py](slice-check.py) with an unsliced STL or 3MF from any project. The [spacer example](../examples/spacer.md) shows the general workflow.
+
+For a Snapmaker U1 with the Snapmaker Orca Flatpak, try this known input from the repository root.
 
 ```sh
-python3 .agents/skills/gridfinity/scripts/slice-check.py workspace/projects/toolholders/knife_holder_1x1.3mf
+python3 tools/slice-check.py workspace/projects/gridfinity/toolholders/knife_holder_1x1.3mf
 ```
 
 The helper resolves inherited system presets for the selected printer and its default process and filaments. It disables networking, preserves orientation and checks **plate 1 only**. Plain STL and geometry-only 3MF need arranging. Projects with Metadata/model_settings.config keep their placement. It leaves the staged input, resolved settings, result.json, slicer.log and G-code in an ignored scratch directory for inspection. Machine defaults can override project settings. Do not use this as a production profile or a check of every plate, material or color. Inspect the actual settings and preview in the slicer. Use manual checks for other slicers.

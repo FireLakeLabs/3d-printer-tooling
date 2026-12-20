@@ -12,4 +12,4 @@ Use the six individual body pieces and three margins once each for these sets. T
 
 The larger-hole set instead has one full body and three margins. Its guide covers the rails only. Plan a split before using a smaller bed.
 
-The names preserve the original distinctions between magnet variants. Verify hole sizes against actual hardware and inspect the sliced pockets before choosing one. The [book fit kit](../projects/Fit-kit/README.md) records a separate experiment.
+The names preserve the original distinctions between magnet variants. Verify hole sizes against actual hardware and inspect the sliced pockets before choosing one. The [book fit kit](../Fit-kit/README.md) records a separate experiment.

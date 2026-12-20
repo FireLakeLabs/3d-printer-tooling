@@ -207,7 +207,7 @@ Row evidence is [doc] from each project's README or site text; the CAD survey di
 - Reusable negative volumes for magnet or screw holes, one per grid layout: proposed in the [moritzmhmk README](https://github.com/moritzmhmk/gridfinity-build123d#screw-holes) [doc]; a ready-made one exists on [Printables 439293](https://www.printables.com/model/439293-perfect-gridfinity-holes) [2nd].
 - [Gridfinity Rebase](https://gridfinity.tools/rebase): finds the bases in an existing STL and replaces them with a base the user chooses, to unify magnet strategy across downloaded models. Its own text lists what it cannot handle: non-42 mm grids, STLs not in mm, and bins whose bases differ by position (site text read from its script bundle) [doc]. It ships OpenSCAD compiled to WASM ([README](https://github.com/SyntaxBlitz/gridfinity-rebase#readme)) [doc].
 - Text, colour painting and cutting large boards into dovetailed pieces are done in the slicer in the GridfinityShadowMaker workflow ([README](https://github.com/tkubic/GridfinityShadowMaker#step-4-color-add-text-and-print)) [doc].
-- OrcaSlicer 2.5.4 and Snapmaker Orca 2.4.2 were present in the test environment. Slicing was tested later in the [workshop trials](../../../tests/scenarios/README.md).
+- OrcaSlicer 2.5.4 and Snapmaker Orca 2.4.2 were present in the test environment. Slicing was tested later in the [workshop trials](../../../../tests/scenarios/README.md).
 
 ## Other hosts
 

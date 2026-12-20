@@ -19,4 +19,4 @@ For a feature missing there, try the upstream [Extended configurator](https://do
 
 Inspect stderr for omitted features as well as errors. A default cup rendering says nothing about every script. For a graphical alternative use the public planner or the FreeCAD workbench.
 
-In the 2 × 3 × 4 example, -wd 1 divides front from back. See the [worked layout](../../../../examples/README.md) for the height above the plate.
+In the 2 × 3 × 4 example, -wd 1 divides front from back. See the [worked layout](../../../../examples/gridfinity.md) for the height above the plate.

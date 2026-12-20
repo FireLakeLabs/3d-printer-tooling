@@ -16,4 +16,4 @@ The first print constrained the handles to about 44 mm and the 5 mm walls failed
 
 ## Rebuild
 
-[Run a scratch copy](../../../docs/getting-started.md#rebuilding-a-holder) of [build_holders.py](build_holders.py) followed by [render_views.py](render_views.py). This regenerates all five designs. Each matching FCStd contains reference geometry and each 3MF contains only the holder. Adjust the corresponding function and regenerate after changes. The rebuild reported watertight meshes and zero modeled interference at rest. That check cannot establish retention or ease of removal.
+[Run a scratch copy](../../../../docs/getting-started.md#rebuilding-a-holder) of [build_holders.py](build_holders.py) followed by [render_views.py](render_views.py). This regenerates all five designs. Each matching FCStd contains reference geometry and each 3MF contains only the holder. Adjust the corresponding function and regenerate after changes. The rebuild reported watertight meshes and zero modeled interference at rest. That check cannot establish retention or ease of removal.
