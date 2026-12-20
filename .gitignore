@@ -1,0 +1,13 @@
+/SETTINGS.local.md
+/.local/
+/workspace/scratch/
+/workspace/library/downloads/
+**/private/
+*.FCBak
+*.FCStd[0-9]*
+__pycache__/
+*.pyc
+.venv/
+*.gcode
+*.gcode.3mf
+result.json
