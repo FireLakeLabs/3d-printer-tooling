@@ -17,6 +17,7 @@ Start here to find an existing design or resume a print. A project's own notes h
 | [Book boxes](projects/gridfinity/Books/README.md) | Seven hinged cases with removable inserts | Check plate quantities, toolhead assignments and the hardware trial below. |
 | [Book fit kit](projects/gridfinity/Fit-kit/README.md) | Magnet ladder, hinges, latch and lettering tests | Match the actual hardware and filament before committing to a set. |
 | [Drawer baseplates](projects/gridfinity/drawers/README.md) | Three variants of a padded 7½ × 9 grid | Select one variant. The combined 6.4 project repeats panel B3. |
+| [Tall open bins](projects/gridfinity/tall-bins/PROJECT.md) | Plain 1 × 6, 1 × 7 and 3 × 5 bins, 73.8 mm tall | Keep the 1 × 7 turned 45° to fit the 270 mm bed. |
 
 ### Book boxes
 
