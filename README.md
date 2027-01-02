@@ -22,7 +22,8 @@ Open this checkout and describe the result you want. For example, “I have a ST
 ## Workshop resources
 
 - [Tool choices](docs/toolchain.md), [offline slicer](tools/README.md) and [troubleshooting](docs/troubleshooting.md)
-- [Design checks](docs/design-principles.md), [research](docs/research/README.md) and [workshop trials](tests/scenarios/README.md)
+- [Design checks](docs/design-principles.md), [measured fits](docs/measured-fits.md), [research](docs/research/README.md) and [workshop trials](tests/scenarios/README.md)
+- [Tuning prints](docs/guides/tuning-prints.md), [printed gauges](docs/guides/gauge-prints.md) and their [sources](docs/guides/print-sources.md)
 - [Project template](templates/project.md), [drawer template](templates/drawer.md) and [local settings template](SETTINGS.example.md)
 
 The workspace is public by default. Keep local preferences in the ignored SETTINGS.local.md, sensitive files under private/ and unreviewed downloads in the [local library](workspace/library/README.md). The local workflow requires no subscription. Slicing stops at review.

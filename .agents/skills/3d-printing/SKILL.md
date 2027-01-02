@@ -17,13 +17,20 @@ Look for an existing solution, including earlier revisions. Record the source, a
 
 Prefer a direct edit, an upstream generator or a simple CAD operation when it meets the need. Keep project-specific code alongside the part when it materially helps reproduction. Use a fresh directory under workspace/scratch for experimental changes.
 
+## Design the geometry
+
+Read the [design rules](references/design-rules.md) before modelling a functional part, and the [joints page](references/design-rules-joints.md) when it has screws, press fits, clips, hinges or moving pieces. Settle the print orientation first, since strength, supports and hole shapes depend on it. Use the [fits measured here](../../../docs/measured-fits.md) ahead of the general numbers.
+
+For a download or a generated part, use sections 3 to 6 as a review list before slicing. Undersides, thin features and bed-facing holes fail the same way whoever drew them.
+
 ## Verify the actual deliverable
 
 - Inspect units, bounds, expected solid count, contact and clearance. Show views or sections that answer the fit question. Keep reference bodies, jigs and print parts distinct.
 - Reopen the exported file. Check mesh integrity, print orientation, support access and the occupied bed area. For assemblies check insertion order and the clearance needed to install fasteners. Confirm quantities across [3MF plates](../../../docs/research/3mf-projects.md).
+- Run the [underside check](../../../tools/README.md#underside-check) on the exported file, in its print orientation. The slicer does not reliably warn about steep undersides.
 - When useful, run the [offline slice check](../../../tools/README.md). Report the printer, material, surface, plates checked, warnings and estimates. Never submit a print as part of a check.
 - Report what was measured, assumed, digitally verified or physically tried. Suggest the smallest useful test for unresolved fit or finish.
 
 ## Leave the next revision easy to start
 
-For a public project use workspace/projects/<name> or an existing collection. Keep a [short recipe](../../../templates/project.md), selected outputs and [print feedback](../../../templates/print-feedback.md) with it. Link the note from the directory. For a private project keep files and identifying details local. Return links to the relevant files and state the open questions.
+For a public project use workspace/projects/<name> or an existing collection. Keep a [short recipe](../../../templates/project.md), selected outputs and [print feedback](../../../templates/print-feedback.md) with it. Link the note from the directory. Copy any fit a print settled to the [measured fits](../../../docs/measured-fits.md). For a private project keep files and identifying details local. Return links to the relevant files and state the open questions.

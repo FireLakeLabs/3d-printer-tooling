@@ -10,8 +10,9 @@ Use the fewest steps that preserve what the next revision will need. [Setup inst
 | Change a dimension or inspect an assembly | Native CAD, or open a STEP copy in FreeCAD | Editable source, controlling dimensions, assembly order and hardware |
 | Make a new part | FreeCAD GUI or FreeCADCmd, as in the [spacer example](../examples/spacer.md) | Short recipe, chosen bodies and exports |
 | Prepare a mesh or multi-color project | Inspect the STL or [3MF contents](research/3mf-projects.md) in a slicer | Orientation, materials, part quantities and plate assignments |
+| Find steep undersides | [Underside check](../tools/README.md#underside-check) on the exported STL or 3MF | What was found and how it is supported |
 | Estimate a print | [Offline slice helper](../tools/README.md) or the intended slicer | Profile, warnings, time and material for each checked plate |
-| Revise a print | [Physical feedback](../templates/print-feedback.md) and a focused test | Actual fit, finish and the change to test next |
+| Revise a print | [Physical feedback](../templates/print-feedback.md), the [measured fits](measured-fits.md) and a focused test | Actual fit, finish and the change to test next |
 
 ## Gridfinity
 
@@ -28,4 +29,4 @@ Use one project directory across modes. A tray found online might need only a dr
 | Slopes, unusual contacts or multiple resting states | [FreeCAD and Gridfinity Workbench](../.agents/skills/gridfinity/references/design.md) | Native file, references, selected export, views and rationale |
 | Check a result | [Geometry and fit](../.agents/skills/gridfinity/references/validation.md), then [offline slicing](../tools/README.md) | Actual bounds, risk, settings, warnings and print feedback |
 
-The only shared executable helper resolves inherited Snapmaker profiles and reports the offline result. Holder builders and renderers live with their individual designs. Use the [research survey](research/gridfinity/README.md) to explore alternatives when a job falls outside this set.
+The [shared helpers](../tools/README.md) estimate a print offline, list steep undersides and convert Snapmaker presets for OrcaSlicer. Holder builders and renderers live with their individual designs. Use the [research survey](research/gridfinity/README.md) to explore alternatives when a job falls outside this set.
