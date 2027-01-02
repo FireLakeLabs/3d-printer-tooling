@@ -9,6 +9,7 @@
 | Extended fails on the stock Flatpak | Try the [separate build](installation.md#gridfinity-extended) with Manifold. The tested RC did not accept the older textmetrics switch. |
 | Local trace page is unavailable | Check podman ps -a, start the existing container, inspect its logs and wait for /api/version to respond. Keep the loopback binding. Verify corners and paper dimensions before accepting a trace. |
 | Slicer says the plate is empty | Check units, actual bounds and placement. Arrange plain exports. Preserve prearranged projects. Inspect result.json and slicer.log in the printed diagnostics directory. |
-| Plate succeeds but bed settings or warnings differ | Read the actual bed and commands in the helper output. Check exclusions and placement manually and choose the installed plate before re-slicing. |
+| Plate succeeds but bed settings or warnings differ | Read the bed and commands in the helper output. Pass `--bed` with the installed surface if they are wrong. Check exclusions and placement manually. |
 | A successful slice still gives a poor fit | Compare the print to the specific pose and reference dimensions. Test neighboring objects, removal and any spring or latch motion. Record the failure against the revision. |
+| OrcaSlicer rejects Snapmaker Orca's printer settings | Its U1 start G-code uses names OrcaSlicer does not have. Keep OrcaSlicer's own U1 printer and use the [converted presets](../tools/README.md#snapmaker-presets-in-orcaslicer). |
 | Snapmaker rejects a newer 3MF with code -24 | Prefer a matching slicer. For an estimate on a known project see the [compatibility option](../tools/README.md). |

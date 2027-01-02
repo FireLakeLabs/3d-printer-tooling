@@ -2,7 +2,7 @@
 
 **Start with the functional surfaces.** Identify what locates the part, takes the load, moves, shows or touches another component. Mark measured dimensions separately from estimates. A decorative face and a bearing surface can need different print orientations.
 
-**Plan production and assembly.** Check material, orientation, layer direction, bed size, support removal and visible seams. Leave room for tools and fasteners. For sets, record how many copies of each part are needed and which ones are alternatives.
+**Plan production and assembly.** Check material, orientation, layer direction, bed size, support removal and visible seams. Leave room for tools and fasteners. The [design rules](../.agents/skills/3d-printing/references/design-rules.md) give geometry for each of these. For sets, record how many copies of each part are needed and which ones are alternatives.
 
 **Check the exported parts.** Inspect a reopened file, including dimensions, number of bodies and any unwanted references. Verify the sliced layers around holes, thin walls and bridges. Try a small test piece when one uncertain fit would spoil the assembly.
 

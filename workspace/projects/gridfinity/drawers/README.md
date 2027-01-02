@@ -12,4 +12,14 @@ Use the six individual body pieces and three margins once each for these sets. T
 
 The larger-hole set instead has one full body and three margins. Its guide covers the rails only. Plan a split before using a smaller bed.
 
-The names preserve the original distinctions between magnet variants. Verify hole sizes against actual hardware and inspect the sliced pockets before choosing one. The [book fit kit](../Fit-kit/README.md) records a separate experiment.
+Measured from the files, each cell has four magnet pockets 2.0 mm deep with eight crush ribs and a 2 mm push-out hole. The [comparison view](views/variants.png) comes from [compare_variants.py](compare_variants.py).
+
+| Variant | Pocket diameter | Across the ribs |
+| --- | --- | --- |
+| Original | 6.0 mm | 5.4 mm |
+| 6.4 | 6.4 mm | 5.8 mm |
+| Larger-hole | 6.5 mm | 5.9 mm |
+
+The names preserve the original distinctions between magnet variants. The 6.4 variant has been printed, and its pockets hold 6 × 2 mm magnets without glue. See the [measured fits](../../../../docs/measured-fits.md). The other two have no recorded result.
+
+Verify hole sizes against actual hardware and inspect the sliced pockets before choosing one. The [book fit kit](../Fit-kit/README.md) records a separate experiment.

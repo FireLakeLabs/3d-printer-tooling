@@ -4,7 +4,9 @@ Copy to SETTINGS.local.md at the repository root and edit the copy. Omit unknown
 
 ## Equipment and commands
 
-Record printers, usable bed sizes, nozzles, build surfaces, common materials, installed applications, versions and working commands. Separate estimation presets from production settings.
+Record printers, usable bed sizes, nozzles, build surfaces, common materials, installed applications, versions and working commands. Separate estimation presets from production settings. Name the slicer and process preset used by default, and the maker of each common filament.
+
+List the hardware on hand, such as screws, nuts, inserts and magnets, with sizes.
 
 ## Preferences
 

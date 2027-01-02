@@ -14,9 +14,11 @@ Start here to find an existing design or resume a print. A project's own notes h
 | [Needle files](projects/gridfinity/fileholder/PROJECT.md) | Six files and one handle on a 2 × 3 base | Upper-end thickness can put the files over the 95 mm drawer limit. |
 | [Digital caliper](projects/gridfinity/caliperholder/PROJECT.md) | Clockwise 6-inch instrument, stored on edge in a 6 × 1 row | Confirm housing thickness and clearance under the measuring tips. |
 | [Everyday tools](projects/gridfinity/toolholders/PROJECT.md) | Husky knife, Skeletool CX, monocle case and flush cutters | The on-edge Skeletool is too tall for this drawer. The revised cutter hood needs a physical trial. |
+| [FatMax 16' tape](projects/gridfinity/tapemeasure/PROJECT.md) | Published 2 × 2 upright bin for the Stanley FatMax Classic 16' | Measure the case height. The tape stands on a floor 7 mm up, under the 95 mm drawer limit. |
 | [Book boxes](projects/gridfinity/Books/README.md) | Seven hinged cases with removable inserts | Check plate quantities, toolhead assignments and the hardware trial below. |
 | [Book fit kit](projects/gridfinity/Fit-kit/README.md) | Magnet ladder, hinges, latch and lettering tests | Match the actual hardware and filament before committing to a set. |
 | [Drawer baseplates](projects/gridfinity/drawers/README.md) | Three variants of a padded 7½ × 9 grid | Select one variant. The combined 6.4 project repeats panel B3. |
+| [Magnet pens](projects/gridfinity/magnet-pen/PROJECT.md) | Magnet insertion tools for both polarities, with a 2 × 3 pen holder, stacking tray and top bin | Try one pen for sliding and magnet fit before printing the rest. The full stack is 94.8 mm. |
 | [Tall open bins](projects/gridfinity/tall-bins/PROJECT.md) | Plain 1 × 6, 1 × 7 and 3 × 5 bins, 73.8 mm tall | Keep the 1 × 7 turned 45° to fit the 270 mm bed. |
 
 ### Book boxes
